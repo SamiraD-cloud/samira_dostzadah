@@ -1,0 +1,37 @@
+        <!DOCTYPE html>
+        <html lang="en">
+        <head>
+            <meta charset="UTF-8">
+            <meta name="viewport" content="width=device-width, initial-scale=1.0">
+            <title>Current Weather</title>
+
+			<!-- css -->
+			<link rel="stylesheet" href="style.css">
+        </head>
+        <body>
+			<h1>Current Weather</h1>
+
+			<!-- city dropdown -->
+			<label for="city">Choose a city:</label>
+  			<select id="city">
+				<option value="Toronto">Toronto, CA</option>
+				<option value="Ottawa">Ottawa, CA</option>
+				<option value="Vancouver">Vancouver, CA</option>
+				<option value="Calgary">Calgary, CA</option>
+			</select>
+
+			<!-- fetch weather data -->
+			<button id="getWeather">Get Weather</button>
+
+			<!-- results -->
+			<h2>Result</h2>
+			<div id="result">
+				<p>Temperature: <span id="temperature"></span></p>
+				<p>Condition: <span id="condition"></span></p>
+				<img id="icon" alt="weather icon" src="" width="64" height="64">
+			</div>
+
+			<!-- js -->
+			<script src="script.js"></script>
+        </body>
+        </html>
